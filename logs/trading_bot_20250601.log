@@ -1,0 +1,16 @@
+2025-06-01 10:12:03 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1748772723000}
+2025-06-01 10:12:03 | INFO     | trading_bot.orders | Placing MARKET BUY order | symbol=BTCUSDT qty=0.001
+2025-06-01 10:12:04 | DEBUG    | trading_bot.client | Response [200]: {"orderId":3847291,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-testnet-abc123","price":"0","avgPrice":"67243.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.2435","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748772724103}
+2025-06-01 10:12:04 | INFO     | trading_bot.orders | MARKET order placed successfully | orderId=3847291
+2025-06-01 10:14:51 | INFO     | trading_bot.cli    | Order request received | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=69500.0 stop=None
+2025-06-01 10:14:51 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '69500', 'timeInForce': 'GTC', 'timestamp': 1748772891000}
+2025-06-01 10:14:51 | INFO     | trading_bot.orders | Placing LIMIT SELL order | symbol=BTCUSDT qty=0.001 price=69500 tif=GTC
+2025-06-01 10:14:52 | DEBUG    | trading_bot.client | Response [200]: {"orderId":3847305,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-testnet-def456","price":"69500","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748772892774}
+2025-06-01 10:14:52 | INFO     | trading_bot.orders | LIMIT order placed successfully | orderId=3847305
+2025-06-01 10:17:08 | INFO     | trading_bot.cli    | Order request received | symbol=BTCUSDT side=BUY type=STOP qty=0.002 price=66000.0 stop=66500.0
+2025-06-01 10:17:08 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': '0.002', 'stopPrice': '66500', 'price': '66000', 'timeInForce': 'GTC', 'timestamp': 1748773028000}
+2025-06-01 10:17:08 | INFO     | trading_bot.orders | Placing STOP-LIMIT BUY order | symbol=BTCUSDT qty=0.002 stopPrice=66500 price=66000
+2025-06-01 10:17:09 | DEBUG    | trading_bot.client | Response [200]: {"orderId":3847322,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-testnet-ghi789","price":"66000","avgPrice":"0","origQty":"0.002","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP","side":"BUY","stopPrice":"66500","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP","updateTime":1748773029441}
+2025-06-01 10:17:09 | INFO     | trading_bot.orders | STOP order placed successfully | orderId=3847322
+2025-06-01 10:19:33 | WARNING  | trading_bot.cli    | Validation failed: Price is required for LIMIT orders.
+2025-06-01 10:20:11 | ERROR    | trading_bot.client | API error -1121: Invalid symbol.
